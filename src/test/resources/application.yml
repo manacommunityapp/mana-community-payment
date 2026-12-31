@@ -38,7 +38,7 @@ payment:
     key-secret: rzp_secret_mock
     webhook-secret: whsec_test_mock
   stripe:
-    secret-key: sk_test_mock
+    secret-key: ""
     webhook-secret: whsec_test_mock
   upi:
     vpa: test@okaxis

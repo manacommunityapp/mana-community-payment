@@ -38,8 +38,8 @@ payment:
     key-secret: ${RAZORPAY_KEY_SECRET:rzp_secret_placeholder}
     webhook-secret: ${RAZORPAY_WEBHOOK_SECRET:rzp_webhook_secret_placeholder}
   stripe:
-    secret-key: ${STRIPE_SECRET_KEY:sk_test_placeholder}
-    webhook-secret: ${STRIPE_WEBHOOK_SECRET:whsec_placeholder}
+    secret-key: ${STRIPE_SECRET_KEY:}
+    webhook-secret: ${STRIPE_WEBHOOK_SECRET:}
   upi:
     vpa: ${UPI_MERCHANT_VPA:mana.platform@okaxis}
     merchant-name: ${UPI_MERCHANT_NAME:Mana Platform Services}
